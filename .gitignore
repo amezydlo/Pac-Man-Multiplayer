@@ -1,0 +1,19 @@
+# Katalogi i pliki generowane przez CMake
+# ----------------------------------------
+build/
+.vscode/
+.vs/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
+# Pliki wykonywalne (systemy operacyjne)
+# ----------------------------------------
+*.exe
+*.dll
+*.so
+*.o
+
+# Notatki
+Notes.md
